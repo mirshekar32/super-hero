@@ -1,0 +1,23 @@
+{
+  "name": "سوپر قهرمان",
+  "short_name": "سوپر قهرمان",
+  "description": "بازی پلتفرمر دوبعدی آفلاین به زبان فارسی",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
